@@ -56,3 +56,18 @@ ANI, AGI, ASI, and the programme-specific SI research track are long-term concep
 ## Contributing and contact
 
 The project is currently maintained as an independent learning and research portfolio. Issues should include a clear problem statement, expected behaviour, evidence, and reproducible steps. See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/RESEARCH_INTEGRITY.md](docs/RESEARCH_INTEGRITY.md).
+
+## Global research and contribution ecosystem
+
+The project maintains dedicated systems for international research discovery, owner-supplied contributions, technical discussions, design decisions, and standards:
+
+- [Global Research Radar](GLOBAL_RESEARCH_RADAR/README.md) — review new papers, datasets, tools, benchmarks, standards, and technologies using a source-first workflow.
+- [User Contributions](USER_CONTRIBUTIONS/README.md) — submit code, notebooks, algorithms, ideas, and experiments for review and integration.
+- [Research Discussions](DISCUSSIONS/README.md) — structured technical debate and research discussion records.
+- [Decision Records](DECISIONS/README.md) — preserve the rationale behind architecture and research decisions.
+- [Research Domains](RESEARCH_DOMAINS/README.md) — living map of relevant scientific and engineering disciplines.
+- [Standards and Governance](STANDARDS_AND_GOVERNANCE/README.md) — quality, safety, privacy, reproducibility, and relevant international frameworks.
+
+All repository content, code comments, technical documents, research records, and contribution templates are maintained in professional English for an international technical audience. Learning discussions may be conducted in Hindi, with technical terms explained in English.
+
+New developments are not adopted merely because they are recent or popular. They are screened for primary-source evidence, prior art, reproducibility, relevance, licensing, safety, and measurable value.
