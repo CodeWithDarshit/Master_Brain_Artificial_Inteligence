@@ -39,7 +39,7 @@ class TestLecture002Probability(unittest.TestCase):
     def test_cross_entropy_is_finite_for_positive_probabilities(self):
         self.assertTrue(math.isfinite(cross_entropy([0.8, 0.2], [0.7, 0.3])))
 
-    def test_kl_divergence_nonnegative(self):
+    def test_cross_entropy_ignores_zero_target_probability(self):\n        self.assertAlmostEqual(cross_entropy([1.0, 0.0], [0.8, 0.2]), -math.log(0.8))\n\n    def test_kl_divergence_nonnegative(self):
         self.assertGreaterEqual(kl_divergence([0.8, 0.2], [0.7, 0.3]), 0.0)
 
     def test_kl_divergence_of_identical_distributions_is_zero(self):
