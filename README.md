@@ -14,7 +14,7 @@ MASTER BRAIN AI is an independent, evidence-driven research and engineering prog
 - [x] Unit tests and continuous-integration workflow
 - [ ] Empirical benchmark against clearly defined baselines
 - [ ] Public-dataset study with documented permissions and limitations
-- [ ] Literature review and formal research question for the next milestone
+- [x] Lecture 001 foundation lesson and research notebook\n- [x] Lecture 002 Part 1: mathematical foundations, Python practical, and unit tests\n- [ ] Lecture 002 probability and information-theory sections\n- [ ] Empirical benchmark against clearly defined baselines
 
 ## Quick start
 
@@ -33,7 +33,7 @@ No GPU, private dataset, or external API key is required for this baseline.
 
 ## Repository map
 
-- `docs/` — research charter, architecture, roadmap, integrity and validation policy
+- `docs/` — research charter, architecture, roadmap, integrity and validation policy\n- `LECTURES/` — sequential course materials, research notebooks, and lesson indexes\n- `GLOBAL_RESEARCH_RADAR/` — dated reviews of relevant external research
 - `src/master_brain_ai/` — installable Python package
 - `tests/` — deterministic unit tests
 - `examples/` — runnable demonstrations
