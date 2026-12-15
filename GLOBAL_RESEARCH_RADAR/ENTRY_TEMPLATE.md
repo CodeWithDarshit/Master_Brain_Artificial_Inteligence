@@ -1,0 +1,26 @@
+# Global Research Radar Entry
+
+- **ID:**
+- **Date reviewed (UTC):**
+- **Title:**
+- **Authors / organisation:**
+- **Publication / release date:**
+- **Source type:** paper / preprint / official report / software / dataset / benchmark / standard / regulation
+- **Primary source URL:**
+- **Version / DOI / commit:**
+- **Research domains:**
+- **Evidence status:** discovery lead / primary-source reviewed / peer-reviewed / reproduced / independently replicated
+- **Problem addressed:**
+- **Prior work and context:**
+- **Main contribution (in the authors' own scope):**
+- **Methods and assumptions:**
+- **Data and evaluation:**
+- **Results and uncertainty:**
+- **Limitations and failure cases:**
+- **Code, data, licence, compute:**
+- **Safety, privacy, ethics, regulatory considerations:**
+- **Relevance to MASTER BRAIN AI:**
+- **Proposed experiment or learning task:**
+- **Decision:** adopt / test / monitor / defer / reject
+- **Reason for decision:**
+- **Related research backlog IDs:**
