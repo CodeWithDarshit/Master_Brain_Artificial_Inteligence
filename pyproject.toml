@@ -13,7 +13,7 @@ authors = [{ name = "MASTER BRAIN AI contributors" }]
 dependencies = []
 
 [project.optional-dependencies]
-dev = ["pytest>=7.4"]
+dev = ["pytest>=7.4", "numpy>=1.26"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
