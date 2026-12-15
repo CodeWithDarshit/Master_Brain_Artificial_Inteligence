@@ -37,7 +37,7 @@ class TestLecture002Math(unittest.TestCase):
         result = artificial_neuron_weighted_sum(
             [0.5, 0.2, 0.9], [0.4, -0.3, 0.8], 0.1
         )
-        self.assertAlmostEqual(result, 0.78)
+        self.assertAlmostEqual(result, 0.96)
 
 
 if __name__ == "__main__":
