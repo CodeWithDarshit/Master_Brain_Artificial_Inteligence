@@ -1,0 +1,23 @@
+# Contribution Record
+
+- **Contribution ID:**
+- **Contributor / attribution:**
+- **Date received:**
+- **Title:**
+- **Contribution type:** code / notebook / algorithm / architecture / research idea / dataset / experiment / document
+- **Original file names / source:**
+- **Origin and licence:**
+- **Intended purpose:**
+- **Expected inputs and outputs:**
+- **Runtime / hardware / dependencies:**
+- **Known limitations:**
+- **Data provenance and privacy review:**
+- **Security review:**
+- **Tests added or updated:**
+- **Test results:**
+- **Documentation updated:**
+- **Integration decision:**
+- **Integration path:**
+- **Commit / pull request:**
+- **Attribution notes:**
+- **Follow-up tasks:**
