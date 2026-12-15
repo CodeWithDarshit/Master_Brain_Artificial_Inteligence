@@ -2,10 +2,10 @@
 
 **Current status:** Part 1 published; probability and information theory are pending.
 
-- [Part 1 — Mathematical foundations](part-1.md)
+- [Part 1 — Mathematical foundations](part-1.md)\n- [Part 2 — Probability, uncertainty, and information theory](part-2.md)\n- [Part 2 research notebook](research_notebook_part2.md)
 - [Research notebook](research_notebook.md)
 - [Runnable Python practical](../../examples/lecture_002/math_foundations.py)
-- [Unit tests](../../tests/test_lecture_002_math.py)
+- [Unit tests — Part 1](../../tests/test_lecture_002_math.py)\n- [Probability and information practical](probability_information.py)\n- [Unit tests — Part 2](../../tests/test_lecture_002_probability.py)
 
 Run from the repository root:
 
