@@ -14,7 +14,7 @@ MASTER BRAIN AI is an independent, evidence-driven research and engineering prog
 - [x] Unit tests and continuous-integration workflow
 - [ ] Empirical benchmark against clearly defined baselines
 - [ ] Public-dataset study with documented permissions and limitations
-- [x] Lecture 001 foundation lesson and research notebook\n- [x] Lecture 002 Part 1: mathematical foundations, Python practical, and unit tests\n- [ ] Lecture 002 probability and information-theory sections\n- [ ] Empirical benchmark against clearly defined baselines
+- [x] Lecture 001 foundation lesson and research notebook\n- [x] Lecture 002 Part 1: mathematical foundations, Python practical, and unit tests\n- [x] Lecture 002 Part 2: probability, uncertainty, and information theory\n- [ ] Empirical benchmark against clearly defined baselines
 
 ## Quick start
 
