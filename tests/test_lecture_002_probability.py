@@ -21,8 +21,7 @@ class TestLecture002Probability(unittest.TestCase):
             conditional_probability(0.0, 0.0)
 
     def test_bayes_sensor_example(self):
-        result = bayes_posterior(0.10, 0.90, 0.20)
-        self.assertAlmostEqual(result, 1 / 3)
+        self.assertAlmostEqual(bayes_posterior(0.10, 0.90, 0.20), 1 / 3)
 
     def test_expected_value_of_fair_die(self):
         self.assertAlmostEqual(expected_value([1, 2, 3, 4, 5, 6], [1 / 6] * 6), 3.5)
@@ -36,10 +35,17 @@ class TestLecture002Probability(unittest.TestCase):
     def test_entropy_of_certain_event(self):
         self.assertAlmostEqual(entropy([1.0, 0.0]), 0.0)
 
+    def test_entropy_rejects_invalid_distribution(self):
+        with self.assertRaises(ValueError):
+            entropy([0.2, 0.2])
+
     def test_cross_entropy_is_finite_for_positive_probabilities(self):
         self.assertTrue(math.isfinite(cross_entropy([0.8, 0.2], [0.7, 0.3])))
 
-    def test_cross_entropy_ignores_zero_target_probability(self):\n        self.assertAlmostEqual(cross_entropy([1.0, 0.0], [0.8, 0.2]), -math.log(0.8))\n\n    def test_kl_divergence_nonnegative(self):
+    def test_cross_entropy_ignores_zero_target_probability(self):
+        self.assertAlmostEqual(cross_entropy([1.0, 0.0], [0.8, 0.2]), -math.log(0.8))
+
+    def test_kl_divergence_nonnegative(self):
         self.assertGreaterEqual(kl_divergence([0.8, 0.2], [0.7, 0.3]), 0.0)
 
     def test_kl_divergence_of_identical_distributions_is_zero(self):
